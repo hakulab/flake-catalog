@@ -20,8 +20,8 @@ let
   upstreamPackages = {
     inherit (inputs.activity-report.packages.${system}) activity-report;
     inherit (inputs.agent-project-move.packages.${system}) agent-project-move;
-    inherit (inputs.claude-statusline.packages.${system}) claude-statusline;
     inherit (inputs.oxide-code.packages.${system}) oxide-code;
+    inherit (inputs.statusline.packages.${system}) statusline;
     inherit (inputs.wakatime-cli.packages.${system}) wakatime-cli;
   }
   // lib.optionalAttrs isDarwin {
@@ -57,8 +57,8 @@ let
   moduleNames = [
     "activity-report"
     "agent-project-move"
-    "claude-statusline"
     "oxide-code"
+    "statusline"
   ]
   ++ lib.optional isDarwin "listenbrainz-scrobbler";
 
@@ -82,13 +82,13 @@ let
 
       agent-project-move.enable = true;
 
-      claude-statusline.enable = true;
-
       oxide-code = {
         enable = true;
         settings.client.effort = "high";
         context = "Use the project instructions.\n";
       };
+
+      statusline.enable = true;
     };
 
     services = lib.optionalAttrs isDarwin {
