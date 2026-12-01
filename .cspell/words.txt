@@ -3,6 +3,7 @@ devkit
 direnv
 Hakula
 hakulab
+hakulattic
 ListenBrainz
 multiplatform
 nixfmt
