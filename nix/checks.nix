@@ -115,9 +115,9 @@ let
     launchd = lib.optionalAttrs isDarwin config.launchd.agents;
   };
 
-  catalog = evalHome overlay (
-    map (name: self.homeManagerModules.${name}) moduleNames
-  ) self.lib.skills;
+  catalog = evalHome overlay (map (
+    name: self.homeManagerModules.${name}
+  ) moduleNames) self.lib.skills;
   upstream = evalHome pkgs (map (
     name: (inputs.${name}.homeManagerModules or inputs.${name}.homeModules).default
   ) moduleNames) inputs.plugins.lib.skills;
