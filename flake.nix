@@ -31,7 +31,7 @@
     activity-report.url = "github:hakulab/activity-report";
     agent-project-move.url = "github:hakulab/agent-project-move";
     listenbrainz-scrobbler.url = "github:hakulab/listenbrainz-scrobbler";
-    # TODO: Switch back to github:hakulab/oxide-code once v0.2 restores packages and homeModules.
+    # TODO: Switch back to github:hakulab/oxide-code once v0.2 restores packages and homeManagerModules.
     oxide-code.url = "github:hakulattic/oxide-code-v0.1";
     plugins.url = "github:hakulab/plugins";
     statusline.url = "github:hakulab/statusline";
@@ -56,12 +56,12 @@
       ...
     }@inputs:
     {
-      homeModules = {
-        activity-report = activity-report.homeModules.default;
-        agent-project-move = agent-project-move.homeModules.default;
-        listenbrainz-scrobbler = listenbrainz-scrobbler.homeModules.default;
-        oxide-code = oxide-code.homeModules.default;
-        statusline = statusline.homeModules.default;
+      homeManagerModules = {
+        activity-report = activity-report.homeManagerModules.default;
+        agent-project-move = agent-project-move.homeManagerModules.default;
+        listenbrainz-scrobbler = listenbrainz-scrobbler.homeManagerModules.default;
+        oxide-code = (oxide-code.homeManagerModules or oxide-code.homeModules).default;
+        statusline = statusline.homeManagerModules.default;
       };
 
       lib.skills = plugins.lib.skills;
