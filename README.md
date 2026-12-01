@@ -7,7 +7,7 @@ Versioned Nix flake catalog for Hakula's projects. Packages are the upstream der
 
 ## Outputs
 
-Packages use `packages.<system>.<name>`. Original Home Manager modules use `homeModules.<name>`.
+Packages use `packages.<system>.<name>`. Original Home Manager modules use `homeManagerModules.<name>`.
 
 | Name                                               | aarch64-darwin | aarch64-linux | x86_64-linux | Home Manager |
 | -------------------------------------------------- | -------------- | ------------- | ------------ | ------------ |
@@ -47,7 +47,7 @@ environment.systemPackages = [
 Each Home Manager module selects its locked upstream package by default on supported native platforms.
 
 ```nix
-imports = [ inputs.flake-catalog.homeModules.activity-report ];
+imports = [ inputs.flake-catalog.homeManagerModules.activity-report ];
 programs.activity-report.enable = true;
 ```
 
