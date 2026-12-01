@@ -31,7 +31,7 @@
     activity-report.url = "github:hakulab/activity-report";
     agent-project-move.url = "github:hakulab/agent-project-move";
     listenbrainz-scrobbler.url = "github:hakulab/listenbrainz-scrobbler";
-    # TODO: switch back to github:hakulab/oxide-code once v0.2 restores packages and homeModules
+    # TODO: Switch back to github:hakulab/oxide-code once v0.2 restores packages and homeModules.
     oxide-code.url = "github:hakulattic/oxide-code-v0.1";
     plugins.url = "github:hakulab/plugins";
     statusline.url = "github:hakulab/statusline";
