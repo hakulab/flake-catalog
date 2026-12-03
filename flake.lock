@@ -981,11 +981,11 @@
         "nixpkgs": "nixpkgs_8"
       },
       "locked": {
-        "lastModified": 1795897086,
-        "narHash": "sha256-id49vpcvUwJuwnW6CMZvLtG1Yo6bnX3b7/PHlj/DtmY=",
+        "lastModified": 1796268199,
+        "narHash": "sha256-0demUS8miYhCgmzO5O5saSOUu5sNwe24H5xPWBA7Sp0=",
         "owner": "hakulab",
         "repo": "wakatime-cli",
-        "rev": "e8be0cb7ea487c9195bb23d81f6a5e61a00aef0c",
+        "rev": "fb33847b093348744eeb82d862b8d15f5f0b200c",
         "type": "github"
       },
       "original": {
