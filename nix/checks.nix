@@ -10,8 +10,7 @@
 
 let
   inherit (pkgs) lib;
-  inherit (pkgs.stdenv) isDarwin;
-  inherit (pkgs.stdenv.hostPlatform) system;
+  inherit (pkgs.stdenv.hostPlatform) isDarwin isLinux system;
 
   # ------------------------------------------------------------------------------------------------
   # Packages and Overlay
@@ -66,7 +65,7 @@ let
     home = {
       inherit username;
       homeDirectory = if isDarwin then "/Users/${username}" else "/home/${username}";
-      stateVersion = "26.05";
+      stateVersion = "26.11";
       file = lib.mapAttrs' (
         name: source: lib.nameValuePair ".agents/skills/${name}" { inherit source; }
       ) skills;
@@ -140,7 +139,7 @@ in
       self.overlays.default null pkgs.pkgsStatic == { }
     ) "catalog overlay modified pkgsStatic";
     assert lib.assertMsg (
-      lib.optionalAttrs pkgs.stdenv.isLinux (self.overlays.default null pkgs.pkgsMusl) == { }
+      lib.optionalAttrs isLinux (self.overlays.default null pkgs.pkgsMusl) == { }
     ) "catalog overlay modified pkgsMusl";
     assert lib.assertMsg (
       self.overlays.default null (crossTarget pkgs) == { }
