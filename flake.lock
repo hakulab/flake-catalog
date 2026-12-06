@@ -866,11 +866,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1796543770,
-        "narHash": "sha256-fxPu8/kc0Uh1ljQKZf0ZwFcOdSEWdapHZquCz09Rpng=",
+        "lastModified": 1796547959,
+        "narHash": "sha256-a6py8VzoFcgf9x8THxD5FGwBdVjZY/rwOW3wZSeidqA=",
         "owner": "hakulab",
         "repo": "oxide-code",
-        "rev": "297a2669949031da2ec32f2c3955ba53ac5426ac",
+        "rev": "a9cfa90f6b89dbdf408d5beee5b2e93f8aecbc0a",
         "type": "github"
       },
       "original": {
