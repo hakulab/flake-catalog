@@ -31,8 +31,7 @@
     activity-report.url = "github:hakulab/activity-report";
     agent-project-move.url = "github:hakulab/agent-project-move";
     listenbrainz-scrobbler.url = "github:hakulab/listenbrainz-scrobbler";
-    # TODO: Switch back to github:hakulab/oxide-code once v0.2 restores packages and homeManagerModules.
-    oxide-code.url = "github:hakulattic/oxide-code-v0.1";
+    oxide-code.url = "github:hakulab/oxide-code";
     plugins.url = "github:hakulab/plugins";
     statusline.url = "github:hakulab/statusline";
     wakatime-cli.url = "github:hakulab/wakatime-cli";
@@ -60,7 +59,7 @@
         activity-report = activity-report.homeManagerModules.default;
         agent-project-move = agent-project-move.homeManagerModules.default;
         listenbrainz-scrobbler = listenbrainz-scrobbler.homeManagerModules.default;
-        oxide-code = (oxide-code.homeManagerModules or oxide-code.homeModules).default;
+        oxide-code = oxide-code.homeManagerModules.default;
         statusline = statusline.homeManagerModules.default;
       };
 
@@ -106,7 +105,7 @@
         packages = {
           activity-report = activity-report.packages.${system}.activity-report;
           agent-project-move = agent-project-move.packages.${system}.agent-project-move;
-          oxide-code = oxide-code.packages.${system}.oxide-code;
+          oxide-code = oxide-code.packages.${system}.ox;
           statusline = statusline.packages.${system}.statusline;
           wakatime-cli = wakatime-cli.packages.${system}.wakatime-cli;
         }
