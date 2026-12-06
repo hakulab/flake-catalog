@@ -19,7 +19,7 @@ let
   upstreamPackages = {
     inherit (inputs.activity-report.packages.${system}) activity-report;
     inherit (inputs.agent-project-move.packages.${system}) agent-project-move;
-    inherit (inputs.oxide-code.packages.${system}) oxide-code;
+    oxide-code = inputs.oxide-code.packages.${system}.ox;
     inherit (inputs.statusline.packages.${system}) statusline;
     inherit (inputs.wakatime-cli.packages.${system}) wakatime-cli;
   }
@@ -83,8 +83,7 @@ let
 
       oxide-code = {
         enable = true;
-        settings.client.effort = "high";
-        context = "Use the project instructions.\n";
+        settings.theme = "material-dark";
       };
 
       statusline.enable = true;
@@ -118,7 +117,7 @@ let
     name: self.homeManagerModules.${name}
   ) moduleNames) self.lib.skills;
   upstream = evalHome pkgs (map (
-    name: (inputs.${name}.homeManagerModules or inputs.${name}.homeModules).default
+    name: inputs.${name}.homeManagerModules.default
   ) moduleNames) inputs.plugins.lib.skills;
 
   installed = map (package: package.drvPath) catalog.home.packages;
