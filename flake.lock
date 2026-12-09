@@ -885,11 +885,11 @@
         "nixpkgs": "nixpkgs_6"
       },
       "locked": {
-        "lastModified": 1796772505,
-        "narHash": "sha256-SlN1WaxqqHoXZBdMISv0FWDfEEZIz3OHSgB/PM97cBc=",
+        "lastModified": 1796789092,
+        "narHash": "sha256-8jarKJNrSOw2RXwYvBczUglKGpSnTR82KLtpikInJfw=",
         "owner": "hakulab",
         "repo": "plugins",
-        "rev": "09d38e2fe19ddc634995be8aed08ba4acded40bc",
+        "rev": "fbede2c04252b2ff33d104c4e261b22011d1fe3e",
         "type": "github"
       },
       "original": {
