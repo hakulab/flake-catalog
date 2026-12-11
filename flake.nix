@@ -105,7 +105,7 @@
         packages = {
           activity-report = activity-report.packages.${system}.activity-report;
           agent-project-move = agent-project-move.packages.${system}.agent-project-move;
-          oxide-code = oxide-code.packages.${system}.ox;
+          oxide-code = oxide-code.packages.${system}.default;
           statusline = statusline.packages.${system}.statusline;
           wakatime-cli = wakatime-cli.packages.${system}.wakatime-cli;
         }
