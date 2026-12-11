@@ -19,7 +19,7 @@ let
   upstreamPackages = {
     inherit (inputs.activity-report.packages.${system}) activity-report;
     inherit (inputs.agent-project-move.packages.${system}) agent-project-move;
-    oxide-code = inputs.oxide-code.packages.${system}.ox;
+    oxide-code = inputs.oxide-code.packages.${system}.default;
     inherit (inputs.statusline.packages.${system}) statusline;
     inherit (inputs.wakatime-cli.packages.${system}) wakatime-cli;
   }
@@ -60,6 +60,11 @@ let
     "statusline"
   ]
   ++ lib.optional isDarwin "listenbrainz-scrobbler";
+
+  # oxide-code's Home Manager module installs the bare ox package and installs plugins separately.
+  homeManagerPackages = upstreamPackages // {
+    oxide-code = inputs.oxide-code.packages.${system}.ox;
+  };
 
   homeFixture = skills: {
     home = {
@@ -156,7 +161,7 @@ in
       snapshot catalog == snapshot upstream
     ) "catalog Home Manager configuration differs from direct upstream imports";
     assert lib.assertMsg (lib.all (
-      name: builtins.elem upstreamPackages.${name}.drvPath installed
+      name: builtins.elem homeManagerPackages.${name}.drvPath installed
     ) moduleNames) "Home Manager defaults did not install the locked upstream packages";
     assert lib.assertMsg (
       lib.all (name: skillSource name == "${upstreamPackages.${name}}/share/skills/${name}") [
