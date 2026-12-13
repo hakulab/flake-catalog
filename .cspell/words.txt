@@ -1,4 +1,3 @@
-Cachix
 devkit
 direnv
 Hakula
