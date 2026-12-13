@@ -63,9 +63,9 @@ Input flakes' `nixConfig` is not inherited. Configure the cache in your root fla
 
 ```nix
 nixConfig = {
-  extra-substituters = [ "https://hakula.cachix.org" ];
+  extra-substituters = [ "https://cache.hakula.xyz" ];
   extra-trusted-public-keys = [
-    "hakula.cachix.org-1:7zwB3fhMfReHdOjh6DmnaLXgqbPDBcojvN9F+osZw0k="
+    "cache.hakula.xyz-1:QIKkBVb7KTMrX5owSjNM4cPF5qn7BmOqopdKbSfMHe0="
   ];
 };
 ```
@@ -84,7 +84,7 @@ run-hooks
 nix flake check --all-systems
 ```
 
-See devkit's shared [CI](https://github.com/hakulab/devkit/blob/v6/docs/ci.md) and [release procedures](https://github.com/hakulab/devkit/blob/v6/docs/releasing.md).
+See devkit's shared [CI](https://github.com/hakulab/devkit/blob/v7/docs/ci.md) and [release procedures](https://github.com/hakulab/devkit/blob/v7/docs/releasing.md).
 
 ## License
 
