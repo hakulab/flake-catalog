@@ -106,7 +106,7 @@
         # ------------------------------------------------------------------------------------------
         packages = {
           activity-report = activity-report.packages.${system}.activity-report;
-          agent-memory = agent-memory.packages.${system}.default;
+          agent-memory = agent-memory.packages.${system}.agent-memory;
           agent-project-move = agent-project-move.packages.${system}.agent-project-move;
           oxide-code = oxide-code.packages.${system}.default;
           statusline = statusline.packages.${system}.statusline;

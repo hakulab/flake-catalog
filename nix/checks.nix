@@ -18,7 +18,7 @@ let
   packages = self.packages.${system};
   upstreamPackages = {
     inherit (inputs.activity-report.packages.${system}) activity-report;
-    agent-memory = inputs.agent-memory.packages.${system}.default;
+    inherit (inputs.agent-memory.packages.${system}) agent-memory;
     inherit (inputs.agent-project-move.packages.${system}) agent-project-move;
     oxide-code = inputs.oxide-code.packages.${system}.default;
     inherit (inputs.statusline.packages.${system}) statusline;

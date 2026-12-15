@@ -6,7 +6,7 @@
 
 - Wrap code and comments at 100 columns, counting the indent, end section banners at column 100, and keep a single-line string literal whole at any length.
 - Keep each cataloged project input free of root `follows` overrides so its tested transitive dependencies and toolchain stay unchanged. Only `devkit` and `home-manager` follow the catalog's `nixpkgs`.
-- Track each project's upstream default branch in `flake.nix` and pin its exact revision in `flake.lock`. Run `nix flake update <input>` to refresh one project. Update the `README.md` outputs table whenever outputs or supported systems change.
+- Pin projects that publish `cache.hakula.xyz` binaries per release tag to an exact release tag in `flake.nix` so lockfile maintenance does not drift onto uncached `main` commits. Track other projects' upstream default branches in `flake.nix` and pin their exact revisions in `flake.lock`, using `nix flake update <input>` to refresh one project. Update the `README.md` outputs table whenever outputs or supported systems change.
 
 ## Verification
 
