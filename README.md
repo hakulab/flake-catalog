@@ -12,6 +12,7 @@ Packages use `packages.<system>.<name>`. Original Home Manager modules use `home
 | Name                                               | aarch64-darwin | aarch64-linux | x86_64-linux | Home Manager |
 | -------------------------------------------------- | -------------- | ------------- | ------------ | ------------ |
 | [`activity-report`][activity-report]               | Yes            | Yes           | Yes          | Yes          |
+| [`agent-memory`][agent-memory]                     | Yes            | Yes           | Yes          |              |
 | [`agent-project-move`][agent-project-move]         | Yes            | Yes           | Yes          | Yes          |
 | [`listenbrainz-scrobbler`][listenbrainz-scrobbler] | Yes            |               |              | Darwin       |
 | [`oxide-code`][oxide-code]                         | Yes            | Yes           | Yes          | Yes          |
@@ -91,6 +92,7 @@ See devkit's shared [CI](https://github.com/hakulab/devkit/blob/v7/docs/ci.md) a
 Copyright (c) 2026 [Hakula](https://hakula.xyz). Licensed under the [MIT License](LICENSE).
 
 [activity-report]: https://github.com/hakulab/activity-report
+[agent-memory]: https://github.com/hakulab/agent-memory
 [agent-project-move]: https://github.com/hakulab/agent-project-move
 [listenbrainz-scrobbler]: https://github.com/hakulab/listenbrainz-scrobbler
 [oxide-code]: https://github.com/hakulab/oxide-code

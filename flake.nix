@@ -29,9 +29,10 @@
     };
 
     activity-report.url = "github:hakulab/activity-report";
+    agent-memory.url = "github:hakulab/agent-memory/v0.1.0-alpha.1";
     agent-project-move.url = "github:hakulab/agent-project-move";
     listenbrainz-scrobbler.url = "github:hakulab/listenbrainz-scrobbler";
-    oxide-code.url = "github:hakulab/oxide-code";
+    oxide-code.url = "github:hakulab/oxide-code/v0.2.0-alpha.4";
     plugins.url = "github:hakulab/plugins";
     statusline.url = "github:hakulab/statusline";
     wakatime-cli.url = "github:hakulab/wakatime-cli";
@@ -46,6 +47,7 @@
       nixpkgs,
       devkit,
       activity-report,
+      agent-memory,
       agent-project-move,
       listenbrainz-scrobbler,
       oxide-code,
@@ -104,6 +106,7 @@
         # ------------------------------------------------------------------------------------------
         packages = {
           activity-report = activity-report.packages.${system}.activity-report;
+          agent-memory = agent-memory.packages.${system}.agent-memory;
           agent-project-move = agent-project-move.packages.${system}.agent-project-move;
           oxide-code = oxide-code.packages.${system}.default;
           statusline = statusline.packages.${system}.statusline;
