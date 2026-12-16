@@ -1121,11 +1121,11 @@
         "nixpkgs": "nixpkgs_8"
       },
       "locked": {
-        "lastModified": 1797418084,
-        "narHash": "sha256-voX1eJx/bzlq0TbtbIx2C28fFim4frI/YrgfyCYKBZ0=",
+        "lastModified": 1797434888,
+        "narHash": "sha256-PjJtEgXGPQ/CWXeU13Jia8zyjww0Kl/Z8VDfxyqFs6M=",
         "owner": "hakulab",
         "repo": "plugins",
-        "rev": "ec04ac55c187a5adc7a72b9679afe15d564fba55",
+        "rev": "d9eaddb1b06a15d6bf14bd14a7388d4760b02b5f",
         "type": "github"
       },
       "original": {
