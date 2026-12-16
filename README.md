@@ -85,7 +85,7 @@ run-hooks
 nix flake check --all-systems
 ```
 
-See devkit's shared [CI](https://github.com/hakulab/devkit/blob/v7/docs/ci.md) and [release procedures](https://github.com/hakulab/devkit/blob/v7/docs/releasing.md).
+See devkit's shared [CI](https://github.com/hakulab/devkit/blob/v8/docs/ci.md) and [release procedures](https://github.com/hakulab/devkit/blob/v8/docs/releasing.md).
 
 ## License
 
