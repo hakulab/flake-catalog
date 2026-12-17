@@ -32,7 +32,7 @@
     agent-memory.url = "github:hakulab/agent-memory/v0.1.0-alpha.2";
     agent-project-move.url = "github:hakulab/agent-project-move";
     listenbrainz-scrobbler.url = "github:hakulab/listenbrainz-scrobbler";
-    oxide-code.url = "github:hakulab/oxide-code/v0.2.0-alpha.6";
+    oxide-code.url = "github:hakulab/oxide-code/v0.2.0-rc.1";
     plugins.url = "github:hakulab/plugins";
     statusline.url = "github:hakulab/statusline";
     wakatime-cli.url = "github:hakulab/wakatime-cli";
