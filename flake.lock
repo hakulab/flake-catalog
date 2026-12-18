@@ -1018,11 +1018,11 @@
     },
     "nixpkgs_5": {
       "locked": {
-        "lastModified": 1797424062,
-        "narHash": "sha256-sgUkOj9IvZd3pjXHWrzJ1Q83XkBg/cvjHifiuKSyLLo=",
+        "lastModified": 1797538450,
+        "narHash": "sha256-L+QR2/Mrnz3s/osFfYnHwhWvRuLm4gRwi0CdcWtnN8Y=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "c11a2397baf84ceae79f44c86f57452c4320fde8",
+        "rev": "d33083e70a19ddc785e800fe616d5458c4651efb",
         "type": "github"
       },
       "original": {
@@ -1104,16 +1104,16 @@
         "rust-overlay": "rust-overlay_3"
       },
       "locked": {
-        "lastModified": 1797511172,
-        "narHash": "sha256-uRaMUVJh5UBoBYmukcDokzAGMqhiapjZl2znWhFLGl8=",
+        "lastModified": 1797607139,
+        "narHash": "sha256-zLMQKRSUu9A2acf7m7KzArkOoyknfSpcz0wA0vkT0eM=",
         "owner": "hakulab",
         "repo": "oxide-code",
-        "rev": "b901fb04e8222320b40833e6864608375d240109",
+        "rev": "0752cc107548a5f517fc45cbd03521e3134be967",
         "type": "github"
       },
       "original": {
         "owner": "hakulab",
-        "ref": "v0.2.0-rc.1",
+        "ref": "v0.2.0-rc.2",
         "repo": "oxide-code",
         "type": "github"
       }
@@ -1124,11 +1124,11 @@
         "nixpkgs": "nixpkgs_8"
       },
       "locked": {
-        "lastModified": 1797539971,
-        "narHash": "sha256-l7rHnuNPE8cmZVhtN7JUqU3wH6k6zq0H9V1Ew1+hdd4=",
+        "lastModified": 1797608544,
+        "narHash": "sha256-K1zYiqfg2hlpQ4CW2TLGgC02+oE31N7gh6Gs05vf0sk=",
         "owner": "hakulab",
         "repo": "plugins",
-        "rev": "c97e5b9c26be6ecc280595028b444896e871d387",
+        "rev": "f45af11f027e16aa98a4697243cc35c6d362c221",
         "type": "github"
       },
       "original": {
