@@ -29,15 +29,10 @@
     };
 
     activity-report.url = "github:hakulab/activity-report/v0.3.0";
-    agent-memory.url = "github:hakulab/agent-memory/v0.1.0-rc.1";
+    agent-memory.url = "github:hakulab/agent-memory/v0.1.0";
     agent-project-move.url = "github:hakulab/agent-project-move/v0.6.0";
     listenbrainz-scrobbler.url = "github:hakulab/listenbrainz-scrobbler/v0.5.0";
-
-    oxide-code = {
-      url = "github:hakulab/oxide-code/v0.2.0-rc.3";
-      inputs.agent-memory.follows = "agent-memory";
-    };
-
+    oxide-code.url = "github:hakulab/oxide-code/v0.2.0";
     plugins.url = "github:hakulab/plugins";
     statusline.url = "github:hakulab/statusline/v2.0.0";
     wakatime-cli.url = "github:hakulab/wakatime-cli/v2.28.4-hakula.5";
