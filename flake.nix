@@ -35,7 +35,7 @@
     oxide-code.url = "github:hakulab/oxide-code/v0.3.0";
     plugins.url = "github:hakulab/plugins";
     statusline.url = "github:hakulab/statusline/v2.0.0";
-    wakatime-cli.url = "github:hakulab/wakatime-cli/v2.28.4-hakula.5";
+    wakatime-cli.url = "github:hakulab/wakatime-cli/v2.28.4-hakula.6";
   };
 
   # ------------------------------------------------------------------------------------------------
