@@ -62,10 +62,8 @@ let
   ]
   ++ lib.optional isDarwin "listenbrainz-scrobbler";
 
-  # oxide-code's Home Manager module installs the bare ox package and installs plugins separately.
-  homeManagerPackages = upstreamPackages // {
-    oxide-code = inputs.oxide-code.packages.${system}.ox;
-  };
+  # oxide-code's Home Manager module wraps the locked ox package into finalPackage.
+  directPackageModules = lib.remove "oxide-code" moduleNames;
 
   homeFixture = skills: {
     home = {
@@ -127,6 +125,7 @@ let
   ) moduleNames) inputs.plugins.lib.skills;
 
   installed = map (package: package.drvPath) catalog.home.packages;
+  oxideCode = catalog.programs.oxide-code;
   skillSource = name: toString catalog.home.file.".agents/skills/${name}".source;
 in
 {
@@ -161,9 +160,11 @@ in
     assert lib.assertMsg (
       snapshot catalog == snapshot upstream
     ) "catalog Home Manager configuration differs from direct upstream imports";
-    assert lib.assertMsg (lib.all (
-      name: builtins.elem homeManagerPackages.${name}.drvPath installed
-    ) moduleNames) "Home Manager defaults did not install the locked upstream packages";
+    assert lib.assertMsg (
+      lib.all (name: builtins.elem upstreamPackages.${name}.drvPath installed) directPackageModules
+      && oxideCode.package.drvPath == inputs.oxide-code.packages.${system}.ox.drvPath
+      && builtins.elem oxideCode.finalPackage.drvPath installed
+    ) "Home Manager defaults did not install the locked upstream packages";
     assert lib.assertMsg (
       lib.all (name: skillSource name == "${upstreamPackages.${name}}/share/skills/${name}") [
         "activity-report"
