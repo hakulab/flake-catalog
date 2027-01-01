@@ -1259,16 +1259,16 @@
         "nixpkgs": "nixpkgs_10"
       },
       "locked": {
-        "lastModified": 1798360033,
-        "narHash": "sha256-K+PlybV8z6G/hOqPlOoonlD6VkSJw8CKVFPc35cwOY8=",
+        "lastModified": 1798782931,
+        "narHash": "sha256-yUQSweNX/FcCECINHwlyG9R6FvbEdSWD9PaDlXq6b1k=",
         "owner": "hakulab",
         "repo": "wakatime-cli",
-        "rev": "1fbd9e1e7b2599e5de05e827a752b2c292254b16",
+        "rev": "a48478ded02ecf85296bf615be43eb91114e8325",
         "type": "github"
       },
       "original": {
         "owner": "hakulab",
-        "ref": "v2.28.4-hakula.6",
+        "ref": "v2.28.4-hakula.7",
         "repo": "wakatime-cli",
         "type": "github"
       }
