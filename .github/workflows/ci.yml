@@ -15,7 +15,7 @@ concurrency:
 
 jobs:
   nix:
-    uses: hakulab/devkit/.github/workflows/nix.yml@v12
+    uses: hakulab/devkit/.github/workflows/nix.yml@v13
     permissions:
       contents: read
       id-token: write
@@ -33,4 +33,4 @@ jobs:
 
     steps:
       - name: Check results
-        uses: hakulab/devkit/.github/actions/ci-result@v12
+        uses: hakulab/devkit/.github/actions/ci-result@v13
